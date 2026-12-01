@@ -29,6 +29,7 @@ This web dashboard relies on a PVWS instance to forward EPICS data via a websock
 
 To run a PVWS instance locally, the [Tomcat 9](https://tomcat.apache.org/download-90.cgi) binaries need to be downloaded.
 After this:
+
 1. Download the nightly webapp `pvws.war` from the [PVWS homepage](https://github.com/ornl-epics/pvws) and place it in `webapps\` of your tomcat download
 2. Create a file called `setenv.bat` in the `bin\` folder of tomcat with your `EPICS_CA_ADDR_LIST` and `EPICS_CA_AUTO_ADDR_LIST` (you can get these by doing `set EPICS_CA` in an `epicsterm.bat`) ie this, where 1.2.3.4 is your CA gateway address:
 ```bat
