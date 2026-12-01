@@ -45,9 +45,8 @@ const Block = memo(function Block({
         setShowAdvanced(!showAdvanced);
       }}
     >
-      <td className="py-1 px-2 w-1/3 flex-row">
+      <td className="underline py-1 px-2 w-1/3 flex-row">
         <a
-          className="underline"
           href={
             grafana_stub +
             pv.human_readable_name +
@@ -71,18 +70,32 @@ const Block = memo(function Block({
               {showAdvanced && "Readback: "}
               {pv.value} {pv.units != null && pv.units}
             </span>
-            <svg
-              id={pv.human_readable_name + "_CIRCLE"}
-              className={
-                "min-w-2 min-h-2 max-w-2 max-h-2 transition-opacity text-green-500 " +
-                (justChanged ? "opacity-100" : "opacity-0")
-              }
-              xmlns="http://www.w3.org/2000/svg"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <circle cx="12" cy="12" r="12" />
-            </svg>
+            <div className="flex justify-between">
+              <a
+                href={
+                  grafana_stub +
+                  pv.human_readable_name +
+                  "&var-inst=" +
+                  instName.toUpperCase().replace("-", "_")
+                }
+                target="_blank"
+                rel="noopener"
+              >
+                <p className="">📈</p>
+              </a>
+              <svg
+                id={pv.human_readable_name + "_CIRCLE"}
+                className={
+                  "min-w-2 m-1 min-h-2 max-w-2 max-h-2 transition-opacity text-green-500  " +
+                  (justChanged ? "opacity-100" : "opacity-0")
+                }
+                xmlns="http://www.w3.org/2000/svg"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="12" r="12" />
+              </svg>
+            </div>
           </div>
 
           {showAdvanced && (
@@ -116,7 +129,7 @@ const Block = memo(function Block({
           )}
         </span>
       </td>
-      <td className="py-1 px-2  flex justify-between items-center">
+      <td className="py-1 px-2 flex justify-between items-center">
         <span
           id={pv.human_readable_name + "_VALUE_RC"}
           title={"Run control in-range?"}
