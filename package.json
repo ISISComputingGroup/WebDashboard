@@ -14,7 +14,7 @@
     "format_check": "biome format"
   },
   "dependencies": {
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/react": "19.3.3",
     "@types/react-dom": "^19.3.0",
     "next": "^16.4.5",
