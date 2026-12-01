@@ -44,10 +44,9 @@ exports[`renders groups correctly with hidden and non hidden groups 1`] = `
             class="border-b border-blue-gray-200 transition duration-100 hover:bg-gray-100 hover:text-black"
           >
             <td
-              class="py-1 px-2 w-1/3 flex-row"
+              class="underline py-1 px-2 w-1/3 flex-row"
             >
               <a
-                class="underline"
                 href="https://shadow.nd.rl.ac.uk/grafana/d/wMlwwaHMk/block-history?viewPanel=2&orgId=1&var-block=aShownBlock&var-inst=TESTING"
                 rel="noopener"
                 target="_blank"
@@ -71,24 +70,39 @@ exports[`renders groups correctly with hidden and non hidden groups 1`] = `
                     2.344
                      
                   </span>
-                  <svg
-                    class="min-w-2 min-h-2 max-w-2 max-h-2 transition-opacity text-green-500 opacity-100"
-                    fill="currentColor"
-                    id="aShownBlock_CIRCLE"
-                    viewBox="0 0 24 24"
-                    xmlns="http://www.w3.org/2000/svg"
+                  <div
+                    class="flex justify-between"
                   >
-                    <circle
-                      cx="12"
-                      cy="12"
-                      r="12"
-                    />
-                  </svg>
+                    <a
+                      href="https://shadow.nd.rl.ac.uk/grafana/d/wMlwwaHMk/block-history?viewPanel=2&orgId=1&var-block=aShownBlock&var-inst=TESTING"
+                      rel="noopener"
+                      target="_blank"
+                    >
+                      <p
+                        class=""
+                      >
+                        📈
+                      </p>
+                    </a>
+                    <svg
+                      class="min-w-2 m-1 min-h-2 max-w-2 max-h-2 transition-opacity text-green-500  opacity-100"
+                      fill="currentColor"
+                      id="aShownBlock_CIRCLE"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="12"
+                      />
+                    </svg>
+                  </div>
                 </div>
               </span>
             </td>
             <td
-              class="py-1 px-2  flex justify-between items-center"
+              class="py-1 px-2 flex justify-between items-center"
             >
               <span
                 id="aShownBlock_VALUE_RC"
@@ -106,10 +120,9 @@ exports[`renders groups correctly with hidden and non hidden groups 1`] = `
             class="border-b border-blue-gray-200 transition duration-100 hover:bg-gray-100 hover:text-black"
           >
             <td
-              class="py-1 px-2 w-1/3 flex-row"
+              class="underline py-1 px-2 w-1/3 flex-row"
             >
               <a
-                class="underline"
                 href="https://shadow.nd.rl.ac.uk/grafana/d/wMlwwaHMk/block-history?viewPanel=2&orgId=1&var-block=aDifferentShownBlock&var-inst=TESTING"
                 rel="noopener"
                 target="_blank"
@@ -133,24 +146,39 @@ exports[`renders groups correctly with hidden and non hidden groups 1`] = `
                     3.14
                      
                   </span>
-                  <svg
-                    class="min-w-2 min-h-2 max-w-2 max-h-2 transition-opacity text-green-500 opacity-100"
-                    fill="currentColor"
-                    id="aDifferentShownBlock_CIRCLE"
-                    viewBox="0 0 24 24"
-                    xmlns="http://www.w3.org/2000/svg"
+                  <div
+                    class="flex justify-between"
                   >
-                    <circle
-                      cx="12"
-                      cy="12"
-                      r="12"
-                    />
-                  </svg>
+                    <a
+                      href="https://shadow.nd.rl.ac.uk/grafana/d/wMlwwaHMk/block-history?viewPanel=2&orgId=1&var-block=aDifferentShownBlock&var-inst=TESTING"
+                      rel="noopener"
+                      target="_blank"
+                    >
+                      <p
+                        class=""
+                      >
+                        📈
+                      </p>
+                    </a>
+                    <svg
+                      class="min-w-2 m-1 min-h-2 max-w-2 max-h-2 transition-opacity text-green-500  opacity-100"
+                      fill="currentColor"
+                      id="aDifferentShownBlock_CIRCLE"
+                      viewBox="0 0 24 24"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="12"
+                      />
+                    </svg>
+                  </div>
                 </div>
               </span>
             </td>
             <td
-              class="py-1 px-2  flex justify-between items-center"
+              class="py-1 px-2 flex justify-between items-center"
             >
               <span
                 id="aDifferentShownBlock_VALUE_RC"
