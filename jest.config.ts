@@ -17,6 +17,7 @@ const config: Config = {
     "!**/*layout.tsx",
     "!app/_app.tsx",
     "!app/components/GithubActionsScheduledJobs.tsx", // relies on an external image (CI badge)
+    "!app/components/ShowHideBeamInfo.tsx", // relies on an external image
     "!app/components/InstrumentData.tsx", // relies on websocket
     "!app/wall/page.tsx", // don't need to test the wall display
     "!app/instruments/page.tsx", // no logic here
